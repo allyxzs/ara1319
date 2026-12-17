@@ -1,0 +1,95 @@
+{
+  "slots": 6,
+  "fragments": [
+    {
+      "id": "carta",
+      "title": "Grandmother's letter fragment",
+      "kind": "letter",
+      "theme": "migration",
+      "era": "1950s",
+      "color": "sepia",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "foto-porto",
+      "title": "Harbour photograph",
+      "kind": "photo",
+      "theme": "work",
+      "era": "1960s",
+      "color": "silver",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "mapa",
+      "title": "Hand-drawn street map",
+      "kind": "map",
+      "theme": "city",
+      "era": "1970s",
+      "color": "blue",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "receita",
+      "title": "Orange cake recipe card",
+      "kind": "recipe",
+      "theme": "food",
+      "era": "1970s",
+      "color": "mustard",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "bilhete",
+      "title": "Ship ticket stub",
+      "kind": "ticket",
+      "theme": "migration",
+      "era": "1960s",
+      "color": "red",
+      "rightsKnown": false,
+      "usable": true
+    },
+    {
+      "id": "tecido",
+      "title": "Apron fabric swatch",
+      "kind": "fabric",
+      "theme": "home",
+      "era": "1980s",
+      "color": "green",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "diario",
+      "title": "School diary page",
+      "kind": "diary",
+      "theme": "school",
+      "era": "1980s",
+      "color": "violet",
+      "rightsKnown": true,
+      "usable": true
+    },
+    {
+      "id": "postal",
+      "title": "Mountain postcard",
+      "kind": "postcard",
+      "theme": "travel",
+      "era": "2000s",
+      "color": "teal",
+      "rightsKnown": false,
+      "usable": true
+    },
+    {
+      "id": "chave",
+      "title": "Brass key rubbing",
+      "kind": "object",
+      "theme": "home",
+      "era": "unknown",
+      "color": "brass",
+      "rightsKnown": true,
+      "usable": false
+    }
+  ]
+}
